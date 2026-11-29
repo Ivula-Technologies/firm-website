@@ -32,7 +32,7 @@ export function Footer() {
             ))}
           </ul>
         </div>
-        <div className="footer__links">
+        <div>
           <h2 className="footer__h">Company</h2>
           <ul className="footer__list">
             <li><Link href="/about">About us</Link></li>
