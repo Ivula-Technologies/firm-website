@@ -652,3 +652,13 @@ input[type="range"] { border-radius: 2px; }
 .itiles a:hover span { color: var(--royal); }
 @media (max-width: 900px) { .itiles { grid-template-columns: repeat(2, 1fr); } }
 .footer__bottom a { color: inherit; }
+
+/* ---------- Shorter on phones ---------- */
+@media (max-width: 720px) {
+  .section { padding: 48px 0; }
+  .side-photo { display: none; }
+  .vhero__facts p:nth-child(n+2) { display: none; }
+  .itiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-right: calc(var(--gutter) * -1); padding-right: var(--gutter); }
+  .itiles li { flex: 0 0 62%; scroll-snap-align: start; }
+  .footer__links { display: none; }
+}

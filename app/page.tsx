@@ -1,29 +1,18 @@
 import Link from "next/link";
 import { Icon } from "@/components/Icon";
-import { Cta, PostCard, SectionHead } from "@/components/ui";
-import { Deadlines, PayeTool } from "@/components/Tools";
+import { Cta, SectionHead } from "@/components/ui";
 import { HeroDeadline } from "@/components/HeroDeadline";
 import { HeroVideo } from "@/components/HeroVideo";
-import { groups, industries, posts, promises, services, type Group } from "@/lib/content";
+import { groups, industries, services, type Group } from "@/lib/content";
 import { upcomingDeadlines } from "@/lib/deadlines";
 import { site } from "@/lib/site";
 import { Photo } from "@/components/Photo";
 import { industryPhoto, photos } from "@/lib/media";
 
-const STEPS = [
-  { title: "Listen", text: "We start with your business, not our checklist." },
-  { title: "Clarify", text: "We show you where you stand, in plain figures." },
-  { title: "Deliver", text: "We do the work, on time and to standard." },
-  { title: "Stay", text: "We remain available after the report is signed." },
-];
-
 const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 export default function Home() {
-  const deadlines = upcomingDeadlines();
-  const next = deadlines[0];
-  const featured = posts.filter((p) => p.meta.featured === "1" || p.meta.start_here === "1");
-  const latest = [...featured, ...posts.filter((p) => !featured.includes(p))].slice(0, 3);
+  const next = upcomingDeadlines()[0];
 
   return (
     <>
@@ -74,41 +63,6 @@ export default function Home() {
 
       <section className="section section--soft">
         <div className="container">
-          <h2 className="h-section">How we work with every client</h2>
-          <ol className="numbered">
-            {promises.map((p) => (
-              <li key={p.title}>
-                <h3>{p.title}</h3>
-                <p>{p.text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <SectionHead
-            eyebrow="Free tools"
-            title="Work it out in a minute"
-            text="Calculators and reminders for Kenyan businesses. Free, and nothing to sign up for."
-            link={{ href: "/free-tools", label: "All free tools" }}
-          />
-          <div className="tools-teaser">
-            <div className="panel">
-              <div className="panel__head"><h3>PAYE and take-home pay</h3></div>
-              <PayeTool />
-            </div>
-            <div className="panel panel--ink">
-              <div className="panel__head"><h3>KRA deadlines</h3></div>
-              <Deadlines initial={deadlines} limit={3} compact />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section section--soft">
-        <div className="container">
           <SectionHead title="Who we work with" text="Kenyan organisations of every size, each with its own rules and reporting." link={{ href: "/industries", label: "All industries" }} />
           <ul className="itiles">
             {industries.map((ind) => (
@@ -120,29 +74,6 @@ export default function Home() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <h2 className="h-section">Four steps, the same on every assignment</h2>
-          <ol className="numbered numbered--steps">
-            {STEPS.map((s) => (
-              <li key={s.title}>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section className="section section--soft">
-        <div className="container">
-          <SectionHead eyebrow="Insights" title="Latest from our tax and ESG teams" link={{ href: "/insights", label: "All insights" }} />
-          <div className="posts">
-            {latest.map((p, i) => <PostCard key={p.slug} post={p} feature={i === 0} />)}
-          </div>
         </div>
       </section>
 

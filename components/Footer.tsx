@@ -24,7 +24,7 @@ export function Footer() {
             </a>
           </div>
         </div>
-        <div>
+        <div className="footer__links">
           <h2 className="footer__h">Services</h2>
           <ul className="footer__list">
             {services.map((s) => (
