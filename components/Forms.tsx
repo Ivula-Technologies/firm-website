@@ -29,7 +29,7 @@ function Fallback({ message }: { message?: string }) {
       <p><strong>{message || "Your message did not send."}</strong> Please reach us directly instead:</p>
       <p className="form__alt">
         <a href={`mailto:${site.email}`}><Icon name="mail" size={16} /> {site.email}</a>
-        <a href={whatsappUrl()} target="_blank" rel="noopener"><WhatsAppIcon size={16} /> WhatsApp</a>
+        {site.whatsapp && <a href={whatsappUrl()} target="_blank" rel="noopener"><WhatsAppIcon size={16} /> WhatsApp</a>}
       </p>
     </div>
   );
@@ -53,7 +53,7 @@ export function EnquiryForm({ kind = "contact", service = "" }: { kind?: "contac
       <div className="form__done" role="status">
         <span className="form__done-icon"><Icon name="circle-check" size={28} /></span>
         <h3>Thank you. We have your message.</h3>
-        <p>We will reply within one working day. If it is urgent, call us on {site.phone} or message us on WhatsApp.</p>
+        <p>We will reply within one working day.{site.phone ? ` If it is urgent, call us on ${site.phone}${site.whatsapp ? " or message us on WhatsApp" : ""}.` : ""}</p>
       </div>
     );
   }

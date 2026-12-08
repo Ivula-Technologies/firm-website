@@ -19,9 +19,11 @@ export function Footer() {
                 <SocialIcon kind={k} />
               </a>
             ))}
-            <a href={whatsappUrl()} target="_blank" rel="noopener" aria-label={`${site.brand} on WhatsApp`}>
-              <WhatsAppIcon size={18} />
-            </a>
+            {site.whatsapp && (
+              <a href={whatsappUrl()} target="_blank" rel="noopener" aria-label={`${site.brand} on WhatsApp`}>
+                <WhatsAppIcon size={18} />
+              </a>
+            )}
           </div>
         </div>
         <div className="footer__links">
@@ -45,10 +47,10 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="footer__h">Visit or call</h2>
+          <h2 className="footer__h">{site.phone ? "Visit or call" : "Visit or write"}</h2>
           <ul className="footer__contact">
             <li><Icon name="map-pin" size={18} /><span>{site.address.join(", ")}</span></li>
-            <li><Icon name="phone" size={18} /><a href={telUrl()}>{site.phone}</a></li>
+            {site.phone && <li><Icon name="phone" size={18} /><a href={telUrl()}>{site.phone}</a></li>}
             <li><Icon name="mail" size={18} /><a href={`mailto:${site.email}`}>{site.email}</a></li>
             <li><Icon name="clock" size={18} /><span>{site.hours.join(". ")}</span></li>
           </ul>
@@ -67,9 +69,11 @@ export function Footer() {
           <li><Link href="/terms-of-use">Terms of use and disclaimer</Link></li>
         </ul>
       </div>
-      <a className="wa-float" href={whatsappUrl()} target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
-        <WhatsAppIcon size={26} />
-      </a>
+      {site.whatsapp && (
+        <a className="wa-float" href={whatsappUrl()} target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+          <WhatsAppIcon size={26} />
+        </a>
+      )}
     </footer>
   );
 }

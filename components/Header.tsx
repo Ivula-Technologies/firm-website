@@ -35,7 +35,7 @@ export function Header() {
         <div className="container topbar__inner">
           <span className="topbar__place">Nairobi, Kenya</span>
           <div className="topbar__links">
-            <a href={telUrl()}><Icon name="phone" size={14} /> {site.phone}</a>
+            {site.phone && <a href={telUrl()}><Icon name="phone" size={14} /> {site.phone}</a>}
             <a href={`mailto:${site.email}`}><Icon name="mail" size={14} /> {site.email}</a>
           </div>
         </div>
@@ -55,9 +55,9 @@ export function Header() {
             ))}
           </ul>
           <div className="nav__mobile-extra">
-            <a href={telUrl()}><Icon name="phone" size={18} /> {site.phone}</a>
+            {site.phone && <a href={telUrl()}><Icon name="phone" size={18} /> {site.phone}</a>}
             <a href={`mailto:${site.email}`}><Icon name="mail" size={18} /> {site.email}</a>
-            <a href={whatsappUrl()} target="_blank" rel="noopener"><WhatsAppIcon size={18} /> Chat on WhatsApp</a>
+            {site.whatsapp && <a href={whatsappUrl()} target="_blank" rel="noopener"><WhatsAppIcon size={18} /> Chat on WhatsApp</a>}
           </div>
         </nav>
         <div className="header__actions">

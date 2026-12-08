@@ -23,7 +23,7 @@ In Vercel, **Project > Settings > Domains**, add `jeniqa.com` and `www.jeniqa.co
 
 ## Before launch
 
-Fill in the placeholders in `lib/site.ts`: phone, WhatsApp number, street address, map search text, office hours and social links. Confirm the tax rates in the same file (preset to February 2025).
+Fill in the details in `lib/site.ts`: phone, WhatsApp number, P.O. Box, map search text, office hours and social links. Phone and WhatsApp are empty until the firm confirms them, and the site hides every call and WhatsApp link (including the floating WhatsApp button) while they are empty. Confirm the tax rates in the same file (preset to February 2025).
 
 ## Home page video
 

@@ -661,4 +661,6 @@ input[type="range"] { border-radius: 2px; }
   .itiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-right: calc(var(--gutter) * -1); padding-right: var(--gutter); }
   .itiles li { flex: 0 0 62%; scroll-snap-align: start; }
   .footer__links { display: none; }
+  .footer__grid { padding-top: 48px; padding-bottom: 32px; gap: 28px; }
+  .footer__grid .footer__list { grid-template-columns: 1fr 1fr; column-gap: 16px; }
 }

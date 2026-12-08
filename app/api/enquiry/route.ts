@@ -84,7 +84,7 @@ export async function POST(req: Request) {
         to: [fields.email],
         reply_to: to[0],
         subject: `We have your message: ${site.brand}`,
-        text: `Dear ${fields.name},\n\nThank you for contacting ${site.brand}. We have received your message and will reply within one working day.\n\nIf it is urgent, call us on ${site.phone}.\n\nKind regards,\n${site.legalName}\n${site.url}`,
+        text: `Dear ${fields.name},\n\nThank you for contacting ${site.brand}. We have received your message and will reply within one working day.${site.phone ? `\n\nIf it is urgent, call us on ${site.phone}.` : ""}\n\nKind regards,\n${site.legalName}\n${site.url}`,
       }).catch((e) => console.error("[enquiry] acknowledgement failed", e));
     }
   } catch (e) {

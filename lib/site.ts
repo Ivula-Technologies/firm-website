@@ -1,6 +1,7 @@
 /**
  * Everything about the firm in one place. Change details here and every page follows.
- * Phone, WhatsApp and address are placeholders until the firm confirms them.
+ * Phone and WhatsApp stay empty until the firm confirms them: while empty, the site
+ * hides every phone and WhatsApp link instead of showing a number that does not work.
  */
 export const site = {
   brand: "JENIQA",
@@ -11,9 +12,9 @@ export const site = {
     "Accounting, tax, advisory and ESG support for Kenyan businesses that want to grow, and to do it right.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.jeniqa.com").replace(/\/$/, ""),
   email: "info@jeniqa.com",
-  phone: "+254 700 000 000",
-  whatsapp: "254700000000",
-  address: ["Upper Hill, Nairobi", "P.O. Box 00000-00100, Nairobi, Kenya"],
+  phone: "" as string, // e.g. "+254 7XX XXX XXX"
+  whatsapp: "" as string, // digits only, e.g. "2547XXXXXXXX"
+  address: ["Upper Hill, Nairobi, Kenya"] as string[], // add the P.O. Box once confirmed
   mapQuery: "Upper Hill, Nairobi, Kenya",
   hours: ["Monday to Friday, 8:00am to 5:00pm", "Saturday by appointment"],
   /**

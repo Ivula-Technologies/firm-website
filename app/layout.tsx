@@ -35,7 +35,7 @@ const org = {
   logo: `${site.url}/icon.svg`,
   image: `${site.url}/opengraph-image.png`,
   email: site.email,
-  telephone: site.phone,
+  ...(site.phone ? { telephone: site.phone } : {}),
   areaServed: { "@type": "Country", name: "Kenya" },
   address: { "@type": "PostalAddress", streetAddress: site.address[0], addressLocality: "Nairobi", addressCountry: "KE" },
   knowsAbout: services.map((s) => s.title),
