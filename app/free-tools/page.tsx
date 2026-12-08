@@ -42,7 +42,7 @@ export default function ToolsPage() {
           </div>
           <aside className="disclaimer">
             <Icon name="info" size={20} />
-            <p>Rates checked as at <strong>{rates.label}</strong>. These tools give an estimate for a typical case and are not tax advice. Allowances, reliefs, exemptions and your own facts can change the answer, so talk to us before you rely on a figure.</p>
+            <p>Rates as at <strong>{rates.label}</strong>, last checked {rates.checked}. These tools give an estimate for a typical case and are not tax advice. Allowances, reliefs, exemptions and your own facts can change the answer, so talk to us before you rely on a figure.</p>
           </aside>
         </div>
       </section>

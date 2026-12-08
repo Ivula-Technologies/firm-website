@@ -19,7 +19,7 @@ export default function IndustriesPage() {
     <>
       <PageHero photo={photos.nairobiTowers} eyebrow="Industries" title="We work across the Kenyan economy" text="Every sector has its own rules, risks and reporting. Here is how we help in each.">
         <nav className="chipnav" aria-label="Industries on this page">
-          {industries.map((i) => <a key={i.title} href={`#${id(i.title)}`}>{i.title}</a>)}
+          {industries.map((i) => <Link key={i.slug} href={`/industries/${i.slug}`}>{i.title}</Link>)}
         </nav>
       </PageHero>
       <section className="section section--soft">
@@ -28,7 +28,7 @@ export default function IndustriesPage() {
             <article key={ind.title} id={id(ind.title)} className="ind reveal">
               <Photo photo={industryPhoto[ind.title]} className="ind__img" sizes="(max-width: 720px) 100vw, 240px" />
               <div>
-                <h2>{ind.title}</h2>
+                <h2><Link href={`/industries/${ind.slug}`}>{ind.title}</Link></h2>
                 <p>{ind.summary}</p>
                 <ul className="pills" aria-label="Services that help">
                   {ind.services.map((slug) => {
@@ -37,7 +37,7 @@ export default function IndustriesPage() {
                   })}
                 </ul>
               </div>
-              <Link href="/request-a-proposal" className="btn btn--ghost btn--sm">Talk to us</Link>
+              <Link href={`/industries/${ind.slug}`} className="btn btn--ghost btn--sm">How we help</Link>
             </article>
           ))}
         </div>

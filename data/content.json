@@ -406,6 +406,26 @@
     "tax",
     "business-advisory",
     "company-secretarial-and-compliance"
+   ],
+   "slug": "smes-and-startups",
+   "seo": "Accountants for SMEs and startups in Kenya: bookkeeping, KRA compliance, payroll and numbers your lender believes.",
+   "needs": [
+    {
+     "title": "Getting set up right",
+     "text": "KRA PIN and obligations, eTIMS invoicing, PAYE and statutory registrations, so the first year starts clean."
+    },
+    {
+     "title": "Books a lender believes",
+     "text": "Monthly bookkeeping and management accounts that banks, investors and partners can rely on."
+    },
+    {
+     "title": "The right tax regime",
+     "text": "Whether turnover tax or income tax suits you, and what each means for your filings and cash."
+    },
+    {
+     "title": "Cash flow and budgets",
+     "text": "A simple forecast so you see a tight month coming before it arrives."
+    }
    ]
   },
   {
@@ -416,6 +436,26 @@
     "accounting-and-bookkeeping",
     "esg-and-sustainability-advisory",
     "payroll-and-hr-support"
+   ],
+   "slug": "ngos-and-non-profits",
+   "seo": "Accounting, audit support and donor reporting for NGOs and non-profits in Kenya.",
+   "needs": [
+    {
+     "title": "Fund and donor accounting",
+     "text": "Income and spending tracked by grant, so each donor report reconciles to the books."
+    },
+    {
+     "title": "Regulatory filings",
+     "text": "Annual returns and accounts for your regulator, and readiness for the Public Benefit Organizations framework."
+    },
+    {
+     "title": "Payroll and withholding tax",
+     "text": "PAYE for staff, withholding tax on consultants and correct treatment of allowances and per diems."
+    },
+    {
+     "title": "Audit readiness",
+     "text": "Schedules and reconciliations ready before the auditor arrives, so the audit is shorter and cleaner."
+    }
    ]
   },
   {
@@ -426,6 +466,26 @@
     "accounting-and-bookkeeping",
     "tax",
     "company-secretarial-and-compliance"
+   ],
+   "slug": "saccos-and-cooperatives",
+   "seo": "Accountants for SACCOs and cooperatives in Kenya: member accounts, regulatory returns, tax and audit readiness.",
+   "needs": [
+    {
+     "title": "Member accounts that reconcile",
+     "text": "Shares, deposits and loans reconciled to the ledger every month, not just at year end."
+    },
+    {
+     "title": "Regulatory returns",
+     "text": "Returns to SASRA or the Commissioner for Cooperative Development prepared on time and consistently."
+    },
+    {
+     "title": "Tax on dividends and interest",
+     "text": "Withholding tax on member dividends and interest handled correctly, with KRA filings that match."
+    },
+    {
+     "title": "Board reporting",
+     "text": "Clear monthly reports so the board and supervisory committee can see the position and act."
+    }
    ]
   },
   {
@@ -437,6 +497,26 @@
     "tax",
     "business-advisory",
     "esg-and-sustainability-advisory"
+   ],
+   "slug": "real-estate-and-construction",
+   "seo": "Accounting and tax for real estate and construction businesses in Kenya: project costing, VAT and rental income tax.",
+   "needs": [
+    {
+     "title": "Project costing",
+     "text": "Costs tracked per project and per phase, so you know which jobs make money."
+    },
+    {
+     "title": "VAT on contracts and sales",
+     "text": "The VAT position on construction contracts, property sales and leases, worked out before you sign."
+    },
+    {
+     "title": "Rental income tax",
+     "text": "Monthly rental income tax filed for landlords and property companies, with records that support it."
+    },
+    {
+     "title": "Financing and investors",
+     "text": "Accounts and projections that lenders and joint-venture partners ask for."
+    }
    ]
   },
   {
@@ -448,6 +528,26 @@
     "tax",
     "payroll-and-hr-support",
     "company-secretarial-and-compliance"
+   ],
+   "slug": "professional-firms",
+   "seo": "Accounting, tax and payroll for law firms, consultancies and other professional practices in Kenya.",
+   "needs": [
+    {
+     "title": "Practice accounts",
+     "text": "Partner or director accounts, profit sharing and drawings kept clear and up to date."
+    },
+    {
+     "title": "VAT and withholding tax on fees",
+     "text": "VAT on professional fees and withholding tax credits matched to KRA records."
+    },
+    {
+     "title": "Payroll for professionals",
+     "text": "PAYE, benefits and statutory deductions for fee earners and support staff."
+    },
+    {
+     "title": "Time to practise",
+     "text": "We keep the finance side running so partners can spend their time on clients."
+    }
    ]
   },
   {
@@ -458,6 +558,26 @@
     "accounting-and-bookkeeping",
     "payroll-and-hr-support",
     "business-advisory"
+   ],
+   "slug": "schools-and-religious-institutions",
+   "seo": "Accounting, payroll and board reporting for schools, churches and other religious institutions in Kenya.",
+   "needs": [
+    {
+     "title": "Fees and collections",
+     "text": "Fee billing, collections and arrears tracked by term, class or ministry."
+    },
+    {
+     "title": "Payroll for staff",
+     "text": "Payroll for teachers, clergy and support staff with every statutory deduction right."
+    },
+    {
+     "title": "Board and trustee reports",
+     "text": "Accounts and budgets in a form boards, trustees and members can follow."
+    },
+    {
+     "title": "Tax status",
+     "text": "Keeping exemptions and obligations in order, including on income from activities outside the main purpose."
+    }
    ]
   },
   {
@@ -469,6 +589,26 @@
     "tax",
     "payroll-and-hr-support",
     "esg-and-sustainability-advisory"
+   ],
+   "slug": "hospitality",
+   "seo": "Accounting and tax for hotels, restaurants and tour businesses in Kenya: VAT, levies, stock and payroll.",
+   "needs": [
+    {
+     "title": "VAT and sector levies",
+     "text": "VAT, tourism levy and other sector charges filed on time from records that support them."
+    },
+    {
+     "title": "Stock and margins",
+     "text": "Food, beverage and stock costs tracked so you see your margins by outlet or menu."
+    },
+    {
+     "title": "Payroll with service charge",
+     "text": "Casual staff, service charge and tips handled correctly in payroll."
+    },
+    {
+     "title": "eTIMS at the till",
+     "text": "Invoices that meet KRA's eTIMS rules, so your customers can claim their costs."
+    }
    ]
   },
   {
@@ -480,6 +620,26 @@
     "tax",
     "esg-and-sustainability-advisory",
     "business-advisory"
+   ],
+   "slug": "agribusiness",
+   "seo": "Accounting, tax and ESG support for farms, processors and agribusinesses in Kenya.",
+   "needs": [
+    {
+     "title": "Seasonal cash flow",
+     "text": "Budgets and forecasts built around planting, harvest and buyer payment cycles."
+    },
+    {
+     "title": "VAT on inputs and produce",
+     "text": "The VAT position on inputs, produce and processed goods, which often differs between them."
+    },
+    {
+     "title": "Crops and livestock in the accounts",
+     "text": "Biological assets and produce valued and reported consistently."
+    },
+    {
+     "title": "ESG for export buyers",
+     "text": "Traceability and sustainability data that European and other export buyers now ask for."
+    }
    ]
   }
  ],
@@ -506,23 +666,6 @@
   }
  ],
  "posts": [
-  {
-   "slug": "breakfast-briefing-what-this-years-tax-changes-mean-for-you",
-   "date": "2026-11-24",
-   "title": "Breakfast briefing: what this year's tax changes mean for you",
-   "excerpt": "Join our tax team for a short breakfast briefing on the year's changes and what to do about them.",
-   "html": "<p>Our tax team will walk through this year's changes in tax law and KRA practice, and take your questions.</p>\n<ul><li>Format: breakfast briefing, one hour</li><li>Location: Nairobi, venue to be confirmed</li><li>Cost: free for clients and guests</li></ul>\n<p>To reserve a place, contact us.</p>",
-   "cats": [
-    "news-events"
-   ],
-   "topics": [],
-   "services": [
-    "tax"
-   ],
-   "meta": {
-    "author_team": "Tax Team"
-   }
-  },
   {
    "slug": "measuring-your-carbon-footprint-scope-1-2-and-3-explained",
    "date": "2026-11-22",

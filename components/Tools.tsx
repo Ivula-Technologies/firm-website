@@ -72,6 +72,7 @@ export function PayeTool() {
           <div><dt><i className="dot dot--stat" />Housing levy</dt><dd>{money(r.ahl)}</dd></div>
           <div className="breakdown__total"><dt>Total cost to employer</dt><dd>{money(r.employer)}</dd></div>
         </dl>
+        <p className="tool__rates">Rates as at {rates.label}: NSSF 6% up to KES {money(rates.uel)}, SHIF {rates.shif}%, housing levy {rates.ahl}%. Last checked {rates.checked}.</p>
       </div>
     </div>
   );
@@ -102,6 +103,7 @@ export function VatTool() {
           <div><dt>VAT at {rates.vat}%</dt><dd>{money(vat)}</dd></div>
           <div className="vatsum__total"><dt>Total</dt><dd>KES {money(net + vat)}</dd></div>
         </dl>
+        <p className="tool__rates">Standard rate {rates.vat}%. Last checked {rates.checked}.</p>
       </div>
     </div>
   );
