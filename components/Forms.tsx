@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import { Icon, WhatsAppIcon } from "./Icon";
 import { site, whatsappUrl } from "@/lib/site";
 
@@ -16,7 +17,10 @@ async function send(kind: string, form: HTMLFormElement): Promise<State> {
       body: JSON.stringify({ kind, ...data }),
     });
     const json = await res.json().catch(() => ({}));
-    if (res.ok) return { status: "sent" };
+    if (res.ok) {
+      track("Form sent", { form: kind });
+      return { status: "sent" };
+    }
     return { status: "error", message: json.error || "Something went wrong." };
   } catch {
     return { status: "error", message: "We could not reach the server." };

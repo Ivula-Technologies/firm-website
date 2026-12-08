@@ -2,14 +2,14 @@ import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { Cta, SectionHead } from "@/components/ui";
 import { HeroDeadline } from "@/components/HeroDeadline";
+import { Deadlines } from "@/components/Tools";
 import { HeroVideo } from "@/components/HeroVideo";
 import { groups, industries, services, type Group } from "@/lib/content";
 import { upcomingDeadlines } from "@/lib/deadlines";
 import { site } from "@/lib/site";
 import { Photo } from "@/components/Photo";
-import { industryPhoto, photos } from "@/lib/media";
+import { industryPhoto } from "@/lib/media";
 
-const slug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 
 export default function Home() {
   const next = upcomingDeadlines()[0];
@@ -43,7 +43,6 @@ export default function Home() {
             <h2 className="h-section">Three things every business must account for</h2>
             <p className="lede">Your money, your obligations and your impact. We help with all three, so you can get on with running the business.</p>
             <Link href="/services" className="link-arrow">All services <Icon name="arrow-right" size={16} /></Link>
-            <Photo photo={photos.laptopBraids} className="side-photo" sizes="(max-width: 900px) 100vw, 40vw" />
           </div>
           <div className="groups">
             {(Object.keys(groups) as Group[]).map((g) => (
@@ -61,13 +60,28 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section">
+        <div className="container deadline-band">
+          <div>
+            <h2 className="h-section">KRA deadlines, counted down</h2>
+            <p className="lede">The filing and payment dates Kenyan businesses miss most, in Nairobi time. Use them, and our free calculators, whether or not you work with us.</p>
+            <ul className="tool-links">
+              <li><Link href="/free-tools#paye">PAYE and take-home pay</Link></li>
+              <li><Link href="/free-tools#vat">VAT calculator</Link></li>
+              <li><Link href="/free-tools#esg-check">ESG readiness check</Link></li>
+            </ul>
+          </div>
+          <div className="deadlines-wrap"><Deadlines initial={upcomingDeadlines()} limit={3} compact /></div>
+        </div>
+      </section>
+
       <section className="section section--soft">
         <div className="container">
           <SectionHead title="Who we work with" text="Kenyan organisations of every size, each with its own rules and reporting." link={{ href: "/industries", label: "All industries" }} />
           <ul className="itiles">
             {industries.map((ind) => (
               <li key={ind.title}>
-                <Link href={`/industries#${slug(ind.title)}`}>
+                <Link href={`/industries/${ind.slug}`}>
                   <Photo photo={industryPhoto[ind.title]} className="itiles__img" sizes="(max-width: 560px) 50vw, 25vw" />
                   <span>{ind.title}</span>
                 </Link>

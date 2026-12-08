@@ -47,9 +47,15 @@ export function telUrl() {
   return `tel:${site.phone.replace(/\s+/g, "")}`;
 }
 
-/** Rates for the free calculators (Finance Act position, February 2025). Update after each Finance Act. */
+/**
+ * Rates for the free calculators. Check after every Finance Act (usually effective 1 July) and every
+ * NSSF gazette notice (usually effective 1 February), then update `label` and `checked`.
+ * NSSF Year 4 (from 1 February 2026): LEL 9,000, UEL 108,000, 6% each side, so at most 6,480 for the employee.
+ * Finance Act 2026 left PAYE bands, personal relief, SHIF and the housing levy unchanged.
+ */
 export const rates = {
-  label: "February 2025",
+  label: "1 February 2026 (NSSF Year 4)",
+  checked: "8 December 2026",
   bands: [
     { upto: 24000, rate: 10 },
     { upto: 32333, rate: 25 },
@@ -62,7 +68,7 @@ export const rates = {
   shifMin: 300,
   ahl: 1.5,
   nssf: 6,
-  lel: 8000,
-  uel: 72000,
+  lel: 9000,
+  uel: 108000,
   vat: 16,
 };

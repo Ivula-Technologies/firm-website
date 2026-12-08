@@ -13,7 +13,7 @@ export type Service = {
   steps: { title: string; text: string }[];
   faqs: { q: string; a: string }[];
 };
-export type Industry = { title: string; icon: string; summary: string; services: string[] };
+export type Industry = { slug: string; title: string; icon: string; summary: string; seo: string; services: string[]; needs: { title: string; text: string }[] };
 export type Post = {
   slug: string;
   date: string;
@@ -102,3 +102,5 @@ export function mdToHtml(md: string) {
     })
     .join("\n");
 }
+
+export const getIndustry = (slug: string) => industries.find((i) => i.slug === slug);
