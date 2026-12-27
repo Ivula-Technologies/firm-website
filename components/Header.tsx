@@ -42,7 +42,7 @@ export function Header() {
       </div>
       <div className="container header__inner">
         <Link href="/" className="header__brand" aria-label={`${site.brand}, home`}>
-          <Logo />
+          <Logo light />
         </Link>
         <nav className="nav" aria-label="Main">
           <ul>
