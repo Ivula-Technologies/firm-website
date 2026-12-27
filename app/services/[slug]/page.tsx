@@ -92,7 +92,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <SectionHead eyebrow="Other services" title="Everything else we help with" />
           <div className="related">
             {services.filter((x) => x.slug !== s.slug).map((x) => (
-              <Link key={x.slug} href={`/services/${x.slug}`} className="scard reveal" style={{ background: "#fff", borderColor: "var(--line)" }}>
+              <Link key={x.slug} href={`/services/${x.slug}`} className="scard reveal">
                 <Photo photo={servicePhoto[x.slug]} className="scard__img" sizes="96px" />
                 <span className="scard__body"><strong>{x.title}</strong><span>{x.promise}</span></span>
                 <Icon name="arrow-up-right" size={18} className="scard__go" />

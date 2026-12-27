@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   ...(isPreview ? { robots: { index: false, follow: false } } : {}),
 };
 
-export const viewport: Viewport = { themeColor: "#0A1B33" };
+export const viewport: Viewport = { themeColor: "#081830" };
 
 const org = {
   "@context": "https://schema.org",
